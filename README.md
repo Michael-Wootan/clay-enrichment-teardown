@@ -42,6 +42,16 @@ flowchart LR
 
 Column-by-column logic, run conditions and the research prompt are in [clay/columns.md](clay/columns.md).
 
+### The table in Clay
+
+The start of the table: the free qualification formula, and the website scrape that only runs on rows that passed it.
+
+![Clay table: qualification formula and gated scrape column](img/clay-table-qualification.png)
+
+The end of the same rows: verification status, tier label and buyer check. Empty cells are rows an earlier gate stopped.
+
+![Clay table: verification status, tier and buyer classification](img/clay-table-tiers.png)
+
 ### What a finished row looks like
 
 Nine rows from the table export, one for each way a row can end. Shop names, people and addresses are removed; the status and tier values are exactly as the table produced them.
