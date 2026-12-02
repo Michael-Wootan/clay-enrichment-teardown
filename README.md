@@ -42,6 +42,24 @@ flowchart LR
 
 Column-by-column logic, run conditions and the research prompt are in [clay/columns.md](clay/columns.md).
 
+### What a finished row looks like
+
+Nine rows from the table export, one for each way a row can end. Shop names, people and addresses are removed; the status and tier values are exactly as the table produced them.
+
+| Company | State | Qualification | AI fit | Person found | Email used | ZeroBounce status | Sub-status | Tier | Buyer check |
+|---|---|---|---|---|---|---|---|---|---|
+| Shop A | NC | QUALIFIED | Fit | Founder | Named work email | valid | | TIER 1 - NAMED CONTACT | BUYER |
+| Shop B | VA | QUALIFIED | Fit | Purchasing Manager | Named work email | valid | | TIER 1 - NAMED CONTACT | BUYER |
+| Shop C | NC | QUALIFIED | Fit | Product Operations Manager | Named work email | valid | | TIER 1 - NAMED CONTACT | NON-BUYER |
+| Shop D | SC | QUALIFIED | Fit | None | Shop's Gmail from its site | valid | alternate | TIER 2 - SHOP INBOX | |
+| Shop E | NC | QUALIFIED | Fit | None | info@ on own domain | do_not_mail | role_based | TIER 2 - ROLE INBOX | |
+| Shop F | NC | QUALIFIED | Fit | None | contact@ on own domain | do_not_mail | role_based_catch_all | REVIEW - CATCH ALL | |
+| Shop G | FL | QUALIFIED | Fit | None | info@ on own domain | invalid | does_not_accept_mail | HOLD - BAD EMAIL | |
+| Shop H | NC | QUALIFIED | NOT A FIT | Not run | Not run | | | | |
+| Shop I | VA | NOT ICP | Not run | Not run | Not run | | | | |
+
+The last two rows are the gating at work: once a row fails a check, no later paid column runs on it.
+
 ## What I learned
 
 ### 1. Put the cheap filter first
