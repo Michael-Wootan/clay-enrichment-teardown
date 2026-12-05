@@ -1,10 +1,14 @@
-# Clay enrichment teardown: 1,395 companies, 239 send-ready leads, and what broke along the way
+# Clay enrichment teardown: testing Clay on a market that is not on LinkedIn
 
-I built one Clay enrichment table end to end on a single month of the Launch plan, logged every credit, and then ran a sample of companies through both Clay and my own scraper-and-verifier stack to see where each one works.
+Most Clay playbooks assume the buyer has a LinkedIn profile and a work email on a company domain. I wanted to see what happens when they don't.
+
+This was a one-month test on the Launch plan. I built one enrichment table end to end, logged every credit, and then ran a sample of the same companies through my own scraper-and-verifier stack to see where each one works.
 
 This repo is the write-up, the column logic, and the scripts.
 
-**The job:** find wholesale buyers at independent smoke and vape shops for a $150 hemp smokables sample pack.
+**The market:** independent brick-and-mortar retailers. Clay's contact search found a person at only 25% of qualified companies, and most usable emails were shop inboxes. The product is regulated and cannot ship to every state, so 23% of what I sourced had to be filtered out before any spend.
+
+**The job:** find wholesale buyers at independent specialty retailers for a $150 sample pack.
 
 | Stage | Companies |
 |---|---|
